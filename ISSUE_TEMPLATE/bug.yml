@@ -1,0 +1,39 @@
+name: Bug
+description: Meld een fout of ongewenst gedrag
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: beschrijving
+    attributes:
+      label: Beschrijving
+      description: Wat gaat er mis?
+    validations:
+      required: true
+  - type: textarea
+    id: reproductie
+    attributes:
+      label: Stappen om te reproduceren
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: verwacht
+    attributes:
+      label: Verwacht gedrag
+    validations:
+      required: true
+  - type: textarea
+    id: werkelijk
+    attributes:
+      label: Werkelijk gedrag
+    validations:
+      required: true
+  - type: input
+    id: omgeving
+    attributes:
+      label: Omgeving
+      description: Bijv. macOS-versie, browser, toestel of commit
